@@ -1,4 +1,3 @@
-# Image_Gallery
 # 🖼️ Image Gallery Website
 
 A simple image gallery webpage built using HTML and CSS.  
